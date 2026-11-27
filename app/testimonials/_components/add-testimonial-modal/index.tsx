@@ -9,7 +9,7 @@ import { TestimonialsService } from "@/services/testimonials.service";
 import { toast } from "sonner";
 import { Plus, X, Loader2 } from "lucide-react";
 import { useTestimonials } from "@/context/testimonials";
-import { uploadImage } from "@/utils/firebase";
+import { uploadImage } from "@/utils/cloudinary";
 
 const AddTestimonialModal = ({ open, setOpen }: { open: boolean; setOpen: (open: boolean) => void }) => {
   const [formData, setFormData] = useState<Omit<ICustomerRating, "date">>({

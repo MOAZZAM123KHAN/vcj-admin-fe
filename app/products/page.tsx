@@ -20,7 +20,7 @@ import ProductsList from "./_components/products-list";
 import { ProductsService } from "@/services/products.service";
 import { toast } from "sonner";
 import { useProducts } from "@/context/products";
-import { uploadImage } from "@/utils/firebase";
+import { uploadImage } from "@/utils/cloudinary";
 import {
   Select,
   SelectContent,

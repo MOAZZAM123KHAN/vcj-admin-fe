@@ -5,7 +5,7 @@ import { EmbedTab, useCreateBlockNote } from "@blocknote/react";
 import { BlockNoteView } from "@blocknote/mantine";
 import "@blocknote/mantine/style.css";
 import { useEffect } from "react";
-import { uploadImage } from "@/utils/firebase";
+import { uploadImage } from "@/utils/cloudinary";
 
 interface EditorProps {
   onChange: (value: string) => void;
